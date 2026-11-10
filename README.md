@@ -65,6 +65,7 @@
 - [Immich Drop Uploader](https://github.com/Nasogaa/immich-drop) - A tiny, zero-login web app for collecting photos/videos from anyone into your Immich server.
 - [Immich Book](https://github.com/ch1bo/immich-book) - Create beautiful photo books from your Immich albums.
 - [Darkroom Log](https://github.com/jaapjan14/darkroom-log) - Browse, sort, and share your Immich albums and library as branded public galleries, with sort-by-date inside albums (missing from Immich's native UI) and a Ken Burns slideshow with music.
+- [Immich Handoff](https://github.com/vfuoglio/immich-handoff) - Hand photos from one Immich account to another just by tagging them, and let guests without Immich send photos through a write-only drop box. Self-hosted, one small container.
   
 ## Distribution
 
