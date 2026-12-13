@@ -46,6 +46,7 @@
 
 ## Slideshow & Display
 
+- [Postcard for Immich](https://apps.microsoft.com/detail/9N76K36HDDV8) - Independent Xbox viewer for shared albums and TV slideshows. Paid with a seven-day trial.
 - [ImmichFrame](https://github.com/3rob3/ImmichFrame) - Run an Immich slideshow in a photo frame.
 - [Immich Kiosk](https://github.com/damongolding/immich-kiosk) - Lightweight slideshow to run on kiosk devices and browsers.
 - [Slyde](https://github.com/SlyWombat/slyde) - Pushes Immich photos to digital photo frames — incl. reviving the discontinued Memento Smart Frame over a reverse-engineered LAN protocol, no cloud.
