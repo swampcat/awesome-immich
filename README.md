@@ -80,12 +80,12 @@
 
 - [Immich Home Assistant](https://github.com/outadoc/immich-home-assistant) - Home Assistant component to display random pictures from your Immich library on dashboards and smart displays.
 
-
 ## Guides
 
 - [How to Self-Host Immich with Docker Compose](https://selfhosting.sh/apps/immich/) - Complete setup guide covering installation, configuration, and external library management.
 - [Immich vs PhotoPrism](https://selfhosting.sh/compare/immich-vs-photoprism/) - Detailed comparison of features, performance, and use cases.
 - [Immich vs Google Photos](https://selfhosting.sh/compare/immich-vs-google-photos/) - Side-by-side comparison for users considering migrating from Google Photos.
+- [Immich backup: what to save to keep your photos](https://www.priviy.com/en/blog/immich-backup) - Why backing up only the upload folder is not enough: the PostgreSQL database holds albums, faces and shared links, so a restore needs both.
 
 ## Contributing
 
