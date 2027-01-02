@@ -58,6 +58,7 @@
 - [Immich Wear](https://github.com/nikosavola/immich-wear) - Unofficial Immich client for Wear OS to browse recent photos, albums, favorites and memories from your wrist.
 - [Immich Memories](https://github.com/sam-dumont/immich-memories) - Generate memory films from Immich photos, videos and Live Photos, with titles, music, a web editor and automatic scheduling.
 - [Foldergram](https://github.com/foldergram/foldergram) - Browse Immich albums and folders in an Instagram-style photo and video feed through a read-only API connection.
+- [Atlas](https://github.com/bysalcedo/atlas) - Detects the trips in your Immich library and shows them on a 3D globe, with routes, a day-by-day gallery and a TV mode.
 
 ## Optimization
 
